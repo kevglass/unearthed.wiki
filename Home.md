@@ -18,5 +18,5 @@ This projects is always open to new contributions from bug fixes to feature adds
 
 ## Modding
 
-The game is intended to be modding so a modding framework has been added. You can find some documentation on modding over on the [[Modding Page][
+The game is intended to be modding so a modding framework has been added. You can find some documentation on modding over on the [[Modding Page]]
 
