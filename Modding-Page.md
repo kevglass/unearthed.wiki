@@ -166,6 +166,24 @@ Finally in this piece of code we add a tool to place this new block. You can see
 
 ### Reacting to Collisions
 
+There are a series of different listeners a mod can react to. A set of these are related to mobs colliding with the world, including `onStandOn`, `onHitHead` and `onBlocked`. In the example mod for bouncy blocks we use the standing on listener like so:
+
+```
+onStandOn = (game, mob, x, y) => {
+    // if we're standing on a bounce block then change the velocity of the player
+    if (game.getBlock(x, y, 0) === 110) {
+        // we want to allow the player to walk across the block with out bouncing
+        if (mob.vy > 1) {
+            mob.vy = -25;
+        }
+    }
+};
+```
+
+Every time any player is blocked from falling the mod function `onStandOn` is called telling us which mob was falling and which location blocked their fall. In this case we check if the block they've fallen on to is our bouncy block (block ID 110). If it is, then we want the player to bounce up off the block. However, we only want that to happen if the player is falling - not if they just walk across the block. 
+
+To achieve this we check if the mob is currently moving down the screen (checking velocity y component - `vy`). If its moving at a reasonable rate then it's likely falling so adjust the mob's velocity so it bounces off. 
+
 ### Reacting to Events
 
 How to react to events
