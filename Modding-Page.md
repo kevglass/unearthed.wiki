@@ -186,4 +186,24 @@ To achieve this we check if the mob is currently moving down the screen (checkin
 
 ### Reacting to Events
 
-How to react to events
+Another aspect of the game is the manual triggering of events in game. We have the trigger button that the player can use at any time and a mod can react. In the switch blocks example we add a new block with ID 122 that acts as a switch that the player can press to toggle the state of other blocks in the world. These other blocks have two states (on and off) and are assigned the IDs 121 and 120. 
+
+In the mod we add a listener for the trigger button like so:
+
+```
+onTrigger = (game, mob, x, y) => {
+    // if the player has triggered our switch
+    if (game.getBlock(x,y,0) === 122) {
+        if (this.switchState === 0) {
+            this.switchState = 1;
+            // we're turning block on so scan through and replace
+            game.replaceAllBlocks(121, 120);
+        } else {
+            this.switchState = 0;
+            game.replaceAllBlocks(120, 121);
+        }
+    }
+};
+```
+
+When a mob triggers a location the mod is invoked. We start by checking if they're triggering on the tile we configured for the switch (122). If they are we then use a piece of internal mod state (you can add as much as you like) to check whether we should be turning blocks on or off. In either case we simply toggle all the blocks of one type to the other. 
