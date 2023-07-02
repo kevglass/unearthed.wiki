@@ -78,6 +78,6 @@ In general you want to keep the Javascript console open while you're working on 
 
 ### Reacting to Collisions
 
-### Reacting to Events
+### Reacting to Events
 
 How to react to events
