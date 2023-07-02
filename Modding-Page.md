@@ -52,15 +52,14 @@ The key classes
 Theres a few example mods available:
 
 * Hello World Mod - just displays a chat message on world start and replaces an asset 
-** [https://github.com/kevglass/unearthed/tree/main/mods/helloworld](https://github.com/kevglass/unearthed/tree/main/mods/helloworld)
+https://github.com/kevglass/unearthed/tree/main/mods/helloworld
 * Tool Mod - creates a magic wand that the player can create random blocks with
-** https://github.com/kevglass/unearthed/tree/main/mods/toolmod
-* World Generate Mod - Generates a flat world with gaps (replaces default world generation)
-** https://github.com/kevglass/unearthed/tree/main/mods/worldgenerate
+https://github.com/kevglass/unearthed/tree/main/mods/toolmod
+* World Generate Mod - Generates a flat world with gaps (replaces default world generation) https://github.com/kevglass/unearthed/tree/main/mods/worldgenerate
 * Switch Mod - create a switch and blocks that can be toggled on and off
-** https://github.com/kevglass/unearthed/tree/main/mods/switchblocks
+https://github.com/kevglass/unearthed/tree/main/mods/switchblocks
 * Bounce Mod - create a new block that the player can bounce on
-** https://github.com/kevglass/unearthed/tree/main/mods/bounceblocks
+https://github.com/kevglass/unearthed/tree/main/mods/bounceblocks
 
 ## Debugging
 
