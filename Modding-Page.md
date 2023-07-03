@@ -9,15 +9,13 @@ Mods can change tools, blocks and mobs - including adding and changing the game 
 The general shape of a mod looks like this in a single file named mod.js:
 
 ```
-(() => {
-    return new class {
-        id = "MyUniqueId";
-        name = "MyName";
-        version = 1;
+return new class {
+    id = "MyUniqueId";
+    name = "MyName";
+    version = 1;
 
-        // ... life cycle and event methods ...
-    }
-})();
+    // ... life cycle and event methods ...
+}
 ```
 
 A mod life cycle follows this flow:
