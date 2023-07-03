@@ -9,7 +9,7 @@ Mods can change tools, blocks and mobs - including adding and changing the game 
 The general shape of a mod looks like this in a single file named mod.js:
 
 ```
-return new class {
+new class {
     id = "MyUniqueId";
     name = "MyName";
     version = 1;
