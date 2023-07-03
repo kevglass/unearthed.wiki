@@ -13,6 +13,8 @@ new class {
     id = "MyUniqueId";
     name = "MyName";
     version = 1;
+    // don't have to set this yet but its here for forward compatibility
+    apiVersion = 0; 
 
     // ... life cycle and event methods ...
 }
