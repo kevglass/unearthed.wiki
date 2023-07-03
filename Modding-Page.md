@@ -95,11 +95,11 @@ Add a tool to the game puts a new item in player's inventory. They'll appear in 
 
 ```
 onGameStart = (game) => {
-    game.addTool("holding/wand", 0, "magic-wand", true);
+    game.addTool("holding/wand", 0, "magic-wand", true, false);
 };
 ```
 
-In this case the graphic to be used for the wand is stored against the cache ID "holding/wand". It's going to place block 0 - this indicates that it doesn't place a block. If this was a tool that placed a block we'd see the ID of the block here. The tool ID we've given is "magic-wand" (see the callback below). Finally the `true` on the end indicates that this tool is used to target empty locations. The pick axe for instance would have a `false` here, because it targets filled locations.
+In this case the graphic to be used for the wand is stored against the cache ID "holding/wand". It's going to place block 0 - this indicates that it doesn't place a block. If this was a tool that placed a block we'd see the ID of the block here. The tool ID we've given is "magic-wand" (see the callback below). Finally the `true` and `false` on the end indicates that this tool is used to target empty locations but not full locations (locations that have a block in). The pick axe for instance would have a `false` and `true` here, because it targets filled locations.
 
 The mod has a listener configured to complete the action of the wand. It looks like this:
 
