@@ -6,6 +6,8 @@ The Unearthed game supports modding through "mods" that make use of the API prov
 
 Mods can change tools, blocks and mobs - including adding and changing the game assets. Mods can be single javascript files (where no assets are required) 
 
+Some sample mods can be installed from the [[Mod Install Page]].
+
 The general shape of a mod looks like this in a single file named mod.js:
 
 ```
