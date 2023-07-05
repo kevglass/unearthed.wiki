@@ -4,7 +4,7 @@
 
 # Setting it Up
 
-* Get the source of the unearthed repository (or use this [https://github.com/kevglass/unearthed/raw/main/builds/unearthed-standalone.zip](ZIP))
+* Get the source of the unearthed repository (or use this [ZIP](https://github.com/kevglass/unearthed/raw/main/builds/unearthed-standalone.zip))
 * From command line go to `unearthed/unearthed-standalone`
 * Run `npm i` to install the dependencies
 
