@@ -21,3 +21,12 @@ Add a wand tool that generates random blocks.
 [Install Now](https://unearthedgame.net/?install=https://github.com/kevglass/unearthed/raw/main/mods/zips/toolmod.zip)
 
 ![image](https://github.com/kevglass/unearthed/assets/3787210/080022c1-65b6-45b0-b752-df092164e890)
+
+# Fox Mod
+
+Add a cute fox called Michael that wanders around
+
+[Install Now](https://unearthedgame.net/?install=https://github.com/kevglass/unearthed/raw/main/mods/zips/foxmod.zip)
+
+![image](https://github.com/kevglass/unearthed/assets/3787210/5bba13da-c67a-4837-baf9-59fe1f7750da)
+
