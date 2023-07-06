@@ -20,6 +20,10 @@ This projects is always open to new contributions from bug fixes to feature adds
 
 The game is intended to be modding so a modding framework has been added. You can find some documentation on modding over on the [[Modding Page]]
 
+Theres also a list of the examples for install over here: [[Mod Install Page]]
+
+And Kenney has created some cool mods over here: [Kenney's Mod Page](https://github.com/KenneyNL/Unearthed-mods)
+
 ## Headless Server
 
 The game can be read as a standalone server by running the game in headless mod. This is running a browser in headless and disabling some game features. Setup information is over at [[Server Setup]]
