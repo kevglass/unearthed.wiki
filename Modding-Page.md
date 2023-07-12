@@ -41,7 +41,7 @@ To install a mod:
 
 ## API for Modding
 
-The full API for mods is described here: [https://github.com/kevglass/unearthed/blob/main/src/mods/Mods.ts](https://github.com/kevglass/unearthed/blob/main/src/mods/Mods.ts). While a mod can access other internal state in the game this may not be supported in the future - fair warning.
+The full API for mods is documented here: [https://kevglass.github.io/unearthed/](https://kevglass.github.io/unearthed/) and is described here: [https://github.com/kevglass/unearthed/blob/main/src/mods/Mods.ts](https://github.com/kevglass/unearthed/blob/main/src/mods/Mods.ts). While a mod can access other internal state in the game this may not be supported in the future - fair warning.
 
 The key classes
 
